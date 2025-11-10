@@ -1,0 +1,116 @@
+Azure Data Engineer – 2 Years Survival Checklist (50 Topics)
+🔹 1. SQL (10 topics)
+
+Joins (Inner, Left, Right, Full, Cross)
+
+Subqueries & CTEs
+
+Window Functions (ROW_NUMBER, RANK, LEAD/LAG, SUM OVER)
+
+Aggregations (GROUP BY, HAVING)
+
+String & Date functions
+
+Indexes (Clustered, Non-clustered)
+
+Query Execution Plan basics
+
+Performance tuning (TOP, EXISTS vs IN)
+
+Data Cleaning (NULL handling, duplicates)
+
+Stored Procedures & Views
+
+🔹 2. Azure Data Factory (ADF) (10 topics)
+
+Linked Services, Datasets, Pipelines
+
+Copy Activity (SQL → ADLS, Blob → SQL)
+
+Integration Runtime (Azure IR vs Self-hosted IR)
+
+Parameters, Variables, Expressions
+
+Pipeline Triggers (Schedule, Event, Tumbling Window)
+
+Incremental Load using Watermark column
+
+Lookup, ForEach, If-Else activities
+
+Error Handling & Logging
+
+Pipeline Monitoring (success/failure runs)
+
+ADF with Key Vault (secure connections)
+
+🔹 3. Azure Data Lake Storage Gen2 (ADLS) (6 topics)
+
+Folder structure: Raw → Processed → Curated
+
+File formats (CSV, Parquet, Delta, JSON, Avro)
+
+Storage tiers (Hot, Cool, Archive)
+
+Security (RBAC, ACLs, SAS tokens)
+
+Hierarchical namespace (directories like file system)
+
+Mounting ADLS in Databricks
+
+🔹 4. Azure Databricks (PySpark) (8 topics)
+
+Reading/writing data from ADLS, Blob, SQL
+
+DataFrames & Spark SQL basics
+
+Transformations (select, filter, withColumn, groupBy, join)
+
+Writing data in CSV, Parquet, Delta formats
+
+Partitioning & Bucketing basics
+
+Caching & Performance tuning (coalesce vs repartition)
+
+Delta Lake basics (ACID transactions)
+
+Notebooks, Jobs, and Git integration
+
+🔹 5. Azure Synapse Analytics (5 topics)
+
+Dedicated vs Serverless SQL Pools
+
+External Tables, OPENROWSET (querying files in ADLS)
+
+Loading data into Synapse (COPY INTO, PolyBase, ADF)
+
+Data Modeling (Star vs Snowflake schema)
+
+Integration with Power BI
+
+🔹 6. Security & Monitoring (4 topics)
+
+Azure Key Vault (store & access secrets)
+
+Managed Identity (secure authentication)
+
+ADF Monitoring & Alerts
+
+Logging (Log Analytics / Monitoring dashboards)
+
+🔹 7. Power BI (Basic) (2 topics)
+
+Connecting Power BI → Azure SQL / Synapse / ADLS
+
+Import vs DirectQuery mode
+
+🔹 8. General Cloud & Tools (5 topics)
+
+Cloud models (IaaS, PaaS, SaaS; Public/Private/Hybrid)
+
+Git/GitHub (clone, push, pull, branch)
+
+Agile/Scrum basics (sprints, JIRA)
+
+Linux basics (file commands, permissions)
+
+Data Quality checks (duplicates, nulls, consistency)
